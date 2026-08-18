@@ -16,6 +16,7 @@ eggs/
 .eggs/
 lib/
 lib64/
+!/Lahja/lib/
 parts/
 sdist/
 var/
@@ -223,4 +224,7 @@ __marimo__/
 /models/
 /data/audio/*.wav
 !/data/audio/.gitkeep
+# regenerable via scripts/prepare_audio.py - keep the manifest, not the clips
+/data/audio_segments/
+/data/uploads/
 
